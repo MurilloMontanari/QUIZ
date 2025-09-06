@@ -1,0 +1,96 @@
+﻿@page
+@model QuizModel
+@{
+    ViewData["Title"] = "Quiz de Futebol";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-lg">
+        <div class="card-body">
+            <h1 class="text-center mb-4">
+                <i class="bi bi-trophy-fill text-warning"></i> Quiz de Futebol
+            </h1>
+
+            <form method="post">
+                <!-- Pergunta 1 -->
+                <div class="mb-4">
+                    <p><strong>1) Quem ganhou a Copa do Mundo de 2002?</strong></p>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q1" value="Brasil" />
+                        <label class="form-check-label">Brasil</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q1" value="Alemanha" />
+                        <label class="form-check-label">Alemanha</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q1" value="Argentina" />
+                        <label class="form-check-label">Argentina</label>
+                    </div>
+                </div>
+
+                <!-- Pergunta 2 -->
+                <div class="mb-4">
+                    <p><strong>2) Quem é o melhor jogador da história do futebol?</strong></p>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q2" value="Cristiano Ronaldo" />
+                        <label class="form-check-label">Cristiano Ronaldo</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q2" value="Pelé" />
+                        <label class="form-check-label">Pelé</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q2" value="Messi" />
+                        <label class="form-check-label">Messi</label>
+                    </div>
+                </div>
+
+                <!-- Pergunta 3 -->
+                <div class="mb-4">
+                    <p><strong>3) Qual país sediou a Copa do Mundo de 2014?</strong></p>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q3" value="Brasil" />
+                        <label class="form-check-label">Brasil</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q3" value="Alemanha" />
+                        <label class="form-check-label">Alemanha</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q3" value="África do Sul" />
+                        <label class="form-check-label">África do Sul</label>
+                    </div>
+                </div>
+
+                <!-- Pergunta 4 -->
+                <div class="mb-4">
+                    <p><strong>4) Qual clube brasileiro tem 3 mundiais?</strong></p>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q4" value="Corinthians" />
+                        <label class="form-check-label">Corinthians</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q4" value="Flamengo" />
+                        <label class="form-check-label">Flamengo</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q4" value="São Paulo" />
+                        <label class="form-check-label">São Paulo</label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-success w-100">
+                    <i class="bi bi-send-fill"></i> Enviar Respostas
+                </button>
+            </form>
+
+            @if (Model.Resultado != null)
+            {
+                <div class="alert alert-info text-center mt-4">
+                    @Model.Resultado
+                </div>
+            }
+        </div>
+    </div>
+</div>
